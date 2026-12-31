@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 150">
+<defs>
+<linearGradient id="p" x2="1" y2="1"><stop stop-color="#bba9ff"/><stop offset="1" stop-color="#5b36c9"/></linearGradient>
+<linearGradient id="w" x2=".4" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#ede9ff"/></linearGradient>
+<path id="sheet" d="M-68 -43 Q-68 -50 -60 -50H45L68 -27V43Q68 50 60 50H-60Q-68 50 -68 43Z"/>
+<path id="star" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10"/>
+</defs>
+<ellipse cx="149" cy="120" rx="90" ry="13" fill="#e6e0ff"/>
+<g transform="translate(138 62) matrix(.86 -.37 .68 .57 0 0)" stroke-linejoin="round">
+<use href="#sheet" x="-27" y="34" fill="#7451db"/><use href="#sheet" x="-24" y="30" fill="url(#p)"/>
+<use href="#sheet" x="-16" y="20" fill="#9982ed"/><use href="#sheet" x="-13" y="16" fill="#d9d1ff"/>
+<use href="#sheet" x="-3" y="4" fill="#b5a3fc"/><use href="#sheet" fill="url(#w)" stroke="#c1afff"/>
+<path d="M45 -50V-32Q45 -27 50 -27H68" fill="#c2b1ff"/>
+<rect x="-50" y="-33" width="25" height="25" rx="4" fill="url(#p)"/>
+<path stroke="#ac97f0" stroke-width="5" stroke-linecap="round" d="M-14 -26H24M-14 -14H12M-47 7H34M-47 20H16M-47 33H3"/>
+</g>
+<path id="shield" fill="url(#p)" d="M198 57Q213 68 230 68V91Q229 115 198 130Q167 115 166 91V68Q183 68 198 57"/>
+<use href="#shield" x="4" y="-3" style="fill:url(#p)" stroke="white" stroke-width="2"/>
+<path d="M189 89l9 9 17-19" stroke="white" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#9678ee"><use href="#star" x="51" y="32"/><use href="#star" x="239" y="38"/><use href="#star" transform="translate(31 92) scale(.6)"/><circle cx="70" cy="119" r="3"/><circle cx="212" cy="20" r="3"/></g></svg>

@@ -1,0 +1,68 @@
+*{box-sizing:border-box}
+:root{--ink:#201c36;--purple:#623bce;--muted:#69667c;--line:#e2e0ed}
+body{margin:0;background:linear-gradient(180deg,#eeeaff,#f8f8fd 480px);min-height:100vh;color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header{background:white;border-bottom:1px solid var(--line)}
+nav,.bar,strong,button,small,.empty,#filters{display:flex;align-items:center}
+nav,.bar{justify-content:space-between}
+nav{max-width:1140px;margin:auto;height:74px;padding:0 5%}
+strong{font-size:23px;letter-spacing:-1px;gap:10px}
+button{cursor:pointer;background:none;border:0;padding:8px 0;font:600 14px system-ui;color:var(--purple);gap:8px;border-radius:8px}
+button:hover:not(:disabled){text-decoration:underline}
+button:disabled{opacity:.5;cursor:default}
+button svg,small svg,.empty svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;fill:none}
+#guide,#clear{color:#504c66}
+main{width:min(900px,92%);margin:auto}
+.hero{display:flex;align-items:center;justify-content:space-between;padding:22px 0 18px}
+.hero img{width:255px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(28px,4vw,42px);letter-spacing:-1.7px;line-height:1.22}
+.hero p{margin-top:10px;color:#615d75;font-size:17px}
+.box,article,dialog{background:white;border:1px solid var(--line);border-radius:18px;padding:24px 30px 30px;box-shadow:0 6px 20px #30265d08}
+label,h2{font-weight:650;letter-spacing:-.45px;font-size:19px}
+.editor{margin:14px 0 9px;display:flex;border:1px solid #ccc9dd;overflow:hidden;border-radius:11px;height:185px}
+.editor:focus-within{border-color:var(--purple);box-shadow:0 0 0 3px #ede8ff}
+textarea,#numbers{padding:15px;font:16px/28px ui-monospace,monospace;border:0;resize:none;outline:0}
+textarea{width:100%;min-width:0;color:var(--ink)}
+textarea::placeholder,#numbers{color:#89869d}
+#numbers{min-width:46px;text-align:right;background:#f8f8fc;border-right:1px solid #efedf5;overflow:hidden;user-select:none;white-space:pre;padding-inline:10px}
+.sub,small,footer,#pages{color:var(--muted);font-size:13px}
+.actions{margin-top:24px;justify-content:start;gap:24px}
+#check{background:var(--purple);color:white;padding:15px 22px;font-size:15px;gap:17px;box-shadow:0 3px 6px #5538b821}
+#check:hover{background:#4d2aba;text-decoration:none}
+small{margin-left:auto;gap:6px}
+small svg{width:15px}
+#results{margin-top:30px;outline:none;scroll-margin:15px}
+h2{font-size:22px}
+.empty{margin-top:13px;justify-content:center;gap:12px;color:var(--muted);border:1px dashed #cbc7de;border-radius:14px;background:#ffffff73;height:104px;font-size:15px}
+.empty svg{width:25px;height:25px;color:#8c79cd}
+footer{text-align:center;margin:26px 0;padding-bottom:24px}
+a{color:var(--purple)}
+dialog{width:min(470px,94%);color:inherit}
+dialog::backdrop{background:#19103370}
+dialog button{float:right;font-size:24px;padding:0 6px}
+dialog p,li{font-size:15px;margin-top:10px}
+code{color:var(--purple);font-weight:600;overflow-wrap:anywhere}
+#filters{gap:6px;margin:14px 0}
+#filters button{padding:9px 13px;color:#504c66}
+#filters [aria-pressed=true]{color:#5226b6;background:#e9e3ff}
+article{margin:12px 0;padding:18px 22px;border-radius:13px}
+article .bar{gap:12px}
+article code{color:var(--ink)}
+b{background:#dcf7ed;color:#116649;border-radius:20px;font-size:13px;padding:4px 12px}
+.bad{color:#ab2a3b;background:#ffe8eb}
+article p,#alert{font-size:14px;margin-top:10px;color:#a52b3a}
+#alert:empty{display:none}
+article .info{color:var(--muted)}
+dl{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 0;font-size:14px}
+dt,#total{color:var(--muted);font-size:13px}
+dd{margin:3px 0 0;font-weight:550}
+[hidden]{display:none!important}
+@media(max-width:700px){
+nav{height:62px}.hero{padding:32px 0 24px}.hero img{display:none}.hero p{font-size:15px}
+.box,article{padding:16px}label{font-size:16px}button{font-size:13px}
+.actions{flex-wrap:wrap;gap:14px 22px;margin-top:18px}small{margin:auto;width:100%;justify-content:center}
+#check{flex:1;justify-content:center;padding:14px 5px;gap:8px}#clear{padding-right:8px}
+#numbers,textarea{padding:10px 7px;font-size:14px}#numbers{min-width:30px}
+.sub,#filters button{font-size:12px}#filters button{padding:8px}
+dl{grid-template-columns:1fr 1fr}article code{font-size:13px}article .bar{flex-wrap:wrap}
+}
